@@ -1,0 +1,827 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-6/"
+     xml:base="http://www.semanticweb.org/idir/ontologies/2025/11/untitled-ontology-6/"
+     xmlns:dbo="http://dbpedia.org/ontology/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:cinema="http://www.univ.dz/ontologies/cinema#">
+    <owl:Ontology rdf:about="http://www.univ.dz/ontologies/cinema"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#dbpedia_link -->
+
+    <owl:AnnotationProperty rdf:about="http://www.univ.dz/ontologies/cinema#dbpedia_link"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#aPourActeur -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#aPourActeur">
+        <owl:inverseOf rdf:resource="http://www.univ.dz/ontologies/cinema#joueDans"/>
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#appartientAGenre -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#appartientAGenre">
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Genre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#composeMusique -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#composeMusique">
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Compositeur"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#incarne -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#incarne">
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Role"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#joueDans -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#joueDans">
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#produit -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#produit">
+        <owl:inverseOf rdf:resource="http://www.univ.dz/ontologies/cinema#produitPar"/>
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Studio"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#produitPar -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#produitPar">
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Studio"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#présentéA -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#présentéA">
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Festival"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#remporte -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#remporte">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Acteur"/>
+                    <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Film"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Prix"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#réalise -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#réalise">
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Réalisateur"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#écrit -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#écrit">
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Scénariste"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#évalue -->
+
+    <owl:ObjectProperty rdf:about="http://www.univ.dz/ontologies/cinema#évalue">
+        <rdfs:domain rdf:resource="http://www.univ.dz/ontologies/cinema#Critique_Article"/>
+        <rdfs:range rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Acteur -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Acteur">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#Personne"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Compositeur -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Compositeur">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#Personne"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#ConceptAbstrait -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#ConceptAbstrait"/>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Critique_Article -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Critique_Article">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#Document"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Document -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Document">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#Oeuvre"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Evenement -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Evenement"/>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Festival -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Festival">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#Evenement"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Film -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Film">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#Oeuvre"/>
+        <cinema:dbpedia_link>http://dbpedia.org/ontology/Film</cinema:dbpedia_link>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Genre -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Genre">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#ConceptAbstrait"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Oeuvre -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Oeuvre"/>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Organisation -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Organisation"/>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Personne -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Personne"/>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Prix -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Prix">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#ConceptAbstrait"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Role -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Role">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#ConceptAbstrait"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Réalisateur -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Réalisateur">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#Personne"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Scénariste -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Scénariste">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#Personne"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Studio -->
+
+    <owl:Class rdf:about="http://www.univ.dz/ontologies/cinema#Studio">
+        <rdfs:subClassOf rdf:resource="http://www.univ.dz/ontologies/cinema#Organisation"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://dbpedia.org/resource/Inception -->
+
+    <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Inception">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+        <owl:sameAs rdf:resource="http://www.univ.dz/ontologies/cinema#Inception"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Inception -->
+
+    <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Inception"/>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Action -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Action">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Allo_Ciné -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Allo_Ciné">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Critique_Article"/>
+        <cinema:évalue rdf:resource="http://www.univ.dz/ontologies/cinema#Inception"/>
+        <cinema:évalue rdf:resource="http://www.univ.dz/ontologies/cinema#La_La_Land"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Bob_Kane -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Bob_Kane">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Scénariste"/>
+        <cinema:écrit rdf:resource="http://www.univ.dz/ontologies/cinema#The_Dark_Knight"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Christian_Bale -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Christian_Bale">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <cinema:incarne rdf:resource="http://www.univ.dz/ontologies/cinema#protagoniste_principale"/>
+        <cinema:joueDans rdf:resource="http://www.univ.dz/ontologies/cinema#The_Dark_Knight"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Christopher_Nolan -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Christopher_Nolan">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Réalisateur"/>
+        <cinema:réalise rdf:resource="http://www.univ.dz/ontologies/cinema#Inception"/>
+        <cinema:réalise rdf:resource="http://www.univ.dz/ontologies/cinema#The_Dark_Knight"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Columbia_Sony_Pictures -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Columbia_Sony_Pictures">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Comédie_Musicale -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Comédie_Musicale">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Craig_Mazin -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Craig_Mazin">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Scénariste"/>
+        <cinema:écrit rdf:resource="http://www.univ.dz/ontologies/cinema#La_La_Land"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Césars -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Césars">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Festival"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Damien_Chazelle -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Damien_Chazelle">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Réalisateur"/>
+        <cinema:réalise rdf:resource="http://www.univ.dz/ontologies/cinema#La_La_Land"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Emma_Stone -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Emma_Stone">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <cinema:joueDans rdf:resource="http://www.univ.dz/ontologies/cinema#La_La_Land"/>
+        <cinema:remporte rdf:resource="http://www.univ.dz/ontologies/cinema#Emmy_Awwards"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Emmy_Awwards -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Emmy_Awwards">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Prix"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Fox -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Fox">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Hans_Zimmer -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Hans_Zimmer">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Compositeur"/>
+        <cinema:composeMusique rdf:resource="http://www.univ.dz/ontologies/cinema#Inception"/>
+        <cinema:composeMusique rdf:resource="http://www.univ.dz/ontologies/cinema#The_Dark_Knight"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Heath_Ledger -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Heath_Ledger">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <cinema:incarne rdf:resource="http://www.univ.dz/ontologies/cinema#antagoniste_principale"/>
+        <cinema:joueDans rdf:resource="http://www.univ.dz/ontologies/cinema#The_Dark_Knight"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Hildur_Guanadottir -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Hildur_Guanadottir">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Compositeur"/>
+        <cinema:composeMusique rdf:resource="http://www.univ.dz/ontologies/cinema#Joker"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Horror -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Horror">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#IMBd -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#IMBd">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Critique_Article"/>
+        <cinema:évalue rdf:resource="http://www.univ.dz/ontologies/cinema#Inception"/>
+        <cinema:évalue rdf:resource="http://www.univ.dz/ontologies/cinema#Joker"/>
+        <cinema:évalue rdf:resource="http://www.univ.dz/ontologies/cinema#La_La_Land"/>
+        <cinema:évalue rdf:resource="http://www.univ.dz/ontologies/cinema#The_Dark_Knight"/>
+        <cinema:évalue rdf:resource="http://www.univ.dz/ontologies/cinema#Titanic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Inception -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Inception">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+        <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q43361"/>
+        <cinema:appartientAGenre rdf:resource="http://www.univ.dz/ontologies/cinema#Thriller"/>
+        <cinema:présentéA rdf:resource="http://www.univ.dz/ontologies/cinema#Oscars"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.wikidata.org/entity/Q43361 -->
+
+    <rdf:Description rdf:about="http://www.wikidata.org/entity/Q43361"/>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#James_Cameroun -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#James_Cameroun">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Réalisateur"/>
+        <cinema:réalise rdf:resource="http://www.univ.dz/ontologies/cinema#Titanic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#James_Horner -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#James_Horner">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Compositeur"/>
+        <cinema:composeMusique rdf:resource="http://www.univ.dz/ontologies/cinema#Titanic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Joaquin_Phoenix -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Joaquin_Phoenix">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <cinema:joueDans rdf:resource="http://www.univ.dz/ontologies/cinema#Joker"/>
+        <cinema:remporte rdf:resource="http://www.univ.dz/ontologies/cinema#Oscar"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Joker -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Joker">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+        <cinema:produitPar rdf:resource="http://www.univ.dz/ontologies/cinema#Warner_Bros"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Jonathan_Nolan -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Jonathan_Nolan">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Scénariste"/>
+        <cinema:écrit rdf:resource="http://www.univ.dz/ontologies/cinema#Inception"/>
+        <cinema:écrit rdf:resource="http://www.univ.dz/ontologies/cinema#The_Dark_Knight"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Joseph_Gordon_Levitt -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Joseph_Gordon_Levitt">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <cinema:joueDans rdf:resource="http://www.univ.dz/ontologies/cinema#Inception"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Justin_Hurwitz -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Justin_Hurwitz">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Compositeur"/>
+        <cinema:composeMusique rdf:resource="http://www.univ.dz/ontologies/cinema#La_La_Land"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Kate_Winslet -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Kate_Winslet">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <cinema:joueDans rdf:resource="http://www.univ.dz/ontologies/cinema#Titanic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#La_La_Land -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#La_La_Land">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+        <cinema:appartientAGenre rdf:resource="http://www.univ.dz/ontologies/cinema#Comédie_Musicale"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Legendary -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Legendary">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Leonardo_Di_Caprio -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Leonardo_Di_Caprio">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <cinema:joueDans rdf:resource="http://www.univ.dz/ontologies/cinema#Inception"/>
+        <cinema:joueDans rdf:resource="http://www.univ.dz/ontologies/cinema#Titanic"/>
+        <cinema:remporte rdf:resource="http://www.univ.dz/ontologies/cinema#Oscar"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Lionsgate -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Lionsgate">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Oscar -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Oscar">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Prix"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Oscars -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Oscars">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Festival"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Pamela_Wallace -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Pamela_Wallace">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Scénariste"/>
+        <cinema:écrit rdf:resource="http://www.univ.dz/ontologies/cinema#Titanic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Paramount -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Paramount">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Robert_De_Niro -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Robert_De_Niro">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <cinema:incarne rdf:resource="http://www.univ.dz/ontologies/cinema#figurant"/>
+        <cinema:joueDans rdf:resource="http://www.univ.dz/ontologies/cinema#Joker"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Romance -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Romance">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Ryan_Gosling -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Ryan_Gosling">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Acteur"/>
+        <cinema:incarne rdf:resource="http://www.univ.dz/ontologies/cinema#protagoniste_principale"/>
+        <cinema:joueDans rdf:resource="http://www.univ.dz/ontologies/cinema#La_La_Land"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#SF -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#SF">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Scott_Silver -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Scott_Silver">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Scénariste"/>
+        <cinema:écrit rdf:resource="http://www.univ.dz/ontologies/cinema#Joker"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#The_Dark_Knight -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#The_Dark_Knight">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+        <cinema:aPourActeur rdf:resource="http://www.univ.dz/ontologies/cinema#Christian_Bale"/>
+        <cinema:aPourActeur rdf:resource="http://www.univ.dz/ontologies/cinema#Heath_Ledger"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Thriller -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Thriller">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Titanic -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Titanic">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+        <cinema:remporte rdf:resource="http://www.univ.dz/ontologies/cinema#Oscar"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Todd_Phillips -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Todd_Phillips">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Réalisateur"/>
+        <cinema:réalise rdf:resource="http://www.univ.dz/ontologies/cinema#Joker"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Universal -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Universal">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Studio"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#Warner_Bros -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#Warner_Bros">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Studio"/>
+        <cinema:produit rdf:resource="http://www.univ.dz/ontologies/cinema#Inception"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#antagoniste_principale -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#antagoniste_principale">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Role"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#antagoniste_secondaire -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#antagoniste_secondaire">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Role"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#figurant -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#figurant">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Role"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#protagoniste_principale -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#protagoniste_principale">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Role"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.univ.dz/ontologies/cinema#protagoniste_secondaire -->
+
+    <owl:NamedIndividual rdf:about="http://www.univ.dz/ontologies/cinema#protagoniste_secondaire">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Role"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.wikidata.org/entity/Q43361 -->
+
+    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q43361">
+        <rdf:type rdf:resource="http://www.univ.dz/ontologies/cinema#Film"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Acteur"/>
+            <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Compositeur"/>
+            <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Réalisateur"/>
+            <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Scénariste"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#ConceptAbstrait"/>
+            <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Evenement"/>
+            <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Oeuvre"/>
+            <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Organisation"/>
+            <rdf:Description rdf:about="http://www.univ.dz/ontologies/cinema#Personne"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
